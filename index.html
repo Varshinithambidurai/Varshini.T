@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Haven | Online Book Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">📚 Book Haven</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="cart-link" href="#books">Cart <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">WELCOME TO BOOK HAVEN</p>
+        <h1>Find your next<br><span>great read.</span></h1>
+        <p>Explore stories, discover new ideas, and find books you'll love.</p>
+        <a class="primary-btn" href="#books">Explore Books</a>
+      </div>
+      <div class="hero-art" aria-label="Stack of books illustration">📚</div>
+    </section>
+
+    <section class="books-section" id="books">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Popular Books</h2></div>
+        <input id="search" type="search" placeholder="Search books..." aria-label="Search books">
+      </div>
+      <div class="book-grid" id="book-list">
+        <article class="book-card" data-title="The Little Prince">
+          <div class="book-cover cover-one">THE LITTLE<br>PRINCE</div>
+          <h3>The Little Prince</h3><p class="author">Antoine de Saint-Exupéry</p>
+          <div class="book-bottom"><strong>₹250</strong><button class="add-btn">Add to Cart</button></div>
+        </article>
+        <article class="book-card" data-title="The Jungle Book">
+          <div class="book-cover cover-two">THE JUNGLE<br>BOOK</div>
+          <h3>The Jungle Book</h3><p class="author">Rudyard Kipling</p>
+          <div class="book-bottom"><strong>₹300</strong><button class="add-btn">Add to Cart</button></div>
+        </article>
+        <article class="book-card" data-title="Pride and Prejudice">
+          <div class="book-cover cover-three">PRIDE &<br>PREJUDICE</div>
+          <h3>Pride and Prejudice</h3><p class="author">Jane Austen</p>
+          <div class="book-bottom"><strong>₹350</strong><button class="add-btn">Add to Cart</button></div>
+        </article>
+        <article class="book-card" data-title="Around the World in 80 Days">
+          <div class="book-cover cover-four">AROUND THE<br>WORLD IN 80 DAYS</div>
+          <h3>Around the World in 80 Days</h3><p class="author">Jules Verne</p>
+          <div class="book-bottom"><strong>₹280</strong><button class="add-btn">Add to Cart</button></div>
+        </article>
+      </div>
+      <p class="empty-message" id="empty-message" hidden>No books found. Try another search.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">ABOUT US</p>
+      <h2>A little place for every book lover.</h2>
+      <p>Book Haven is a simple online book shop where readers can browse a collection of popular books and add their favourites to the cart.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Contact Us</h2><p>Email: hello@bookhaven.example</p></div>
+      <p>Happy reading! ✨</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Book Haven. Made for book lovers.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
